@@ -1,0 +1,9 @@
+B67 20078 353383 bağımsız CNF; asıl numara aynı
+c 1871601 of 4139232 lemmas in core using 249105555 resolution steps
+c 6935 RAT lemmas in core; 29 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 20078 variables and 353383 clauses
+c VERIFIED
+c allocated 1024 2385334 301170
+c Added clauses = 2224984.  Deleted clauses = 2224023.  Max live clauses = 353383
+c verification time = 28.33 secs

@@ -1,0 +1,51 @@
+Asıl formülden elenmiş izin çıkarım sayıları ve iki bağımsız doğrulama
+9-9-2 1080 ekleme 4641 silme 30976 bayt
+9-8-3 59839 ekleme 80962 silme 1736526 bayt
+G6-6-6 334529 ekleme 364496 silme 11836806 bayt
+G9-7-4 424700 ekleme 459108 silme 16863447 bayt
+G9-6-5 799867 ekleme 840117 silme 30718588 bayt
+9-9-2
+c 1080 of 28253 lemmas in core using 46768 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 10640 variables and 158201 clauses
+c VERIFIED
+c allocated 1024 1067856 159600
+c Added clauses = 159281.  Deleted clauses = 159064.  Max live clauses = 158201
+c verification time = 0.05 secs
+9-8-3
+c 59839 of 362614 lemmas in core using 4749858 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 10640 variables and 158060 clauses
+c VERIFIED
+c allocated 1024 1066905 159600
+c Added clauses = 217899.  Deleted clauses = 217140.  Max live clauses = 158060
+c verification time = 1.09 secs
+G6-6-6
+c 334529 of 980485 lemmas in core using 33896915 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 7650 variables and 102713 clauses
+c VERIFIED
+c allocated 1024 693312 76500
+c Added clauses = 437242.  Deleted clauses = 436806.  Max live clauses = 102713
+c verification time = 3.58 secs
+G9-7-4
+c 424700 of 1306935 lemmas in core using 48870039 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 10640 variables and 159654 clauses
+c VERIFIED
+c allocated 1024 1077664 159600
+c Added clauses = 584354.  Deleted clauses = 583642.  Max live clauses = 159654
+c verification time = 4.64 secs
+G9-6-5
+c 799867 of 2217184 lemmas in core using 95815499 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 10640 variables and 159563 clauses
+c VERIFIED
+c allocated 1024 1077049 159600
+c Added clauses = 959430.  Deleted clauses = 958670.  Max live clauses = 159563
+c verification time = 8.60 secs

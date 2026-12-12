@@ -1,0 +1,9 @@
+AB>BC=CA, destek 0,7,14. Bağımsız 20078 değişken / 353358 madde.
+c 1006727 of 2090454 lemmas in core using 116189137 resolution steps
+c 7323 RAT lemmas in core; 30 redundant literals in core lemmas
+s VERIFIED
+c parsed a formula with 20078 variables and 353358 clauses
+c VERIFIED
+c allocated 1024 2385166 301170
+c Added clauses = 1360085.  Deleted clauses = 1359384.  Max live clauses = 353358
+c verification time = 15.05 secs

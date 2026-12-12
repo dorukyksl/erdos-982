@@ -1,0 +1,9 @@
+# İki uzun kabın ortak desteği ikizkenar olduğunda
+
+**(a, d)** \((A,B,C)=(0,7,14)\), \(|AB|=|BC|=d\) olsun. \(|AC|>d\) ise olası bir karşıörnek yoktur. \(|AC|=d\) eşkenar yüzeyi ayrı 18 yaprakta elenir. Birlikte, ortak desteğin açısı \(\angle ABC\ge60^\circ\) olan bütün ikizkenar destek üçgenlerini kapsarlar. Bütün çokgen için bir yansıma simetrisi varsayılmamıştır.
+
+**(a)** \(r_A(d),r_B(d),r_C(d)\) her destekte \(0,\ldots,8\) arasında numaralanan gerçek uzaklıkların yerel sırası olsun. Her birinde yedi kenarlı bir kapta büyüyen son mesafe \(d\)'dir; üç sıra da en az 6'dır. Taban \(|AC|>d\) olduğunda \(A,C\)'nin her biri ayrıca \(d\)'den büyük bir uzaklık görmek zorundadır. Böylece \(r_A(d),r_C(d)\in\{6,7\}\). \(A,C\)'nin yer değiştirmesiyle \(r_A(d)\le r_C(d)\) seçilebilir. Üç uç sıra çifti ile üç \(B\) sırası tam dokuz yaprak verir. Taban \(|AC|<d\) olduğunda uç sıra çifti altıdır ve aynı yöntem on sekiz yaprak verir. Bir yaprak çelişkiye götürülürse o yaprağın bütün gerçek koordinatları elenir.
+
+**(a)** `ikiz_modeli.py` önceki güçlü modeli, bütün üç destekten yapılan genel projeksiyonların iki yönlü sonuçlarını, iki kenarın eşitliğini, tabanla sıkı karşılaştırmasını ve seçilen üç yerel sırayı kullanır. Projeksiyonların ispatı `GEOMETRI.md` içindedir. Her yeni madde numaralandırmadan bağımsız ikinci kodla yeniden kurulur; atomlar anlamlarıyla eşlenir.
+
+**(d)** `ikiz_uzun_dogrulama.log` dokuz uzun-taban sertifikasının her biri için bağımsız CNF büyüklüğünü ve iki ayrı çıkarım denetimini kaydeder. Tekrar için bu dizinde `python3 -B eskenar_dogrula.py --aile uzun --hepsi` çalıştırılabilir. Eşkenar için `--aile eskenar`, kesinleştirilen kısa-taban yaprakları için `--aile kisa` kullanılır. `--hepsi`, seçilen ailenin bütün yapraklarının kanıtını gerektirir. `--dal 686` tek yaprağı seçer.

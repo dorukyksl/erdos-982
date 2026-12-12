@@ -1,0 +1,50 @@
+control n=5: exact known ranks admitted for 1 cap types; too-small ranks violate 20 clauses
+control n=6: exact known ranks admitted for 2 cap types; too-small ranks violate 12 clauses
+control n=7: exact known ranks admitted for 2 cap types; too-small ranks violate 28 clauses
+control n=8: exact known ranks admitted for 3 cap types; too-small ranks violate 16 clauses
+control n=9: exact known ranks admitted for 3 cap types; too-small ranks violate 36 clauses
+control n=10: exact known ranks admitted for 4 cap types; too-small ranks violate 20 clauses
+control n=11: exact known ranks admitted for 4 cap types; too-small ranks violate 44 clauses
+control n=12: exact known ranks admitted for 6 cap types; too-small ranks violate 24 clauses
+control n=13: exact known ranks admitted for 5 cap types; too-small ranks violate 52 clauses
+control n=14: exact known ranks admitted for 7 cap types; too-small ranks violate 28 clauses
+control n=15: exact known ranks admitted for 7 cap types; too-small ranks violate 60 clauses
+control n=16: exact known ranks admitted for 9 cap types; too-small ranks violate 32 clauses
+control n=17: exact known ranks admitted for 8 cap types; too-small ranks violate 68 clauses
+control n=18: exact known ranks admitted for 11 cap types; too-small ranks violate 36 clauses
+start=0 caps=(4, 2, 2) k=3 bad=8 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+start=0 caps=(4, 2, 2) k=4 bad=0 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+start=0 caps=(2, 4, 2) k=3 bad=8 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+start=0 caps=(2, 4, 2) k=4 bad=0 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+start=0 caps=(2, 2, 4) k=3 bad=8 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+start=0 caps=(2, 2, 4) k=4 bad=0 local counts=[4, 3, 4, 3, 4, 3, 4, 3]
+Inventory: 16 mandatory cap proofs through n=16 and 4 optional n=18 cap proofs.
+checker control actual contradiction: accepted
+checker control missing dependency: rejected
+checker control forward dependency: rejected
+checker control satisfiable formula: rejected
+checker control tautology plus illegal empty: rejected
+checker control non-final contradiction: rejected
+producer/semantic-checker integration control passed
+n=6 caps=2-2-2 variables=210 clauses=819 canonical_sha256=17d03b79176521e289e3fbc7ef1a81a314274f8ddec73d47ecdd307262207c44 verified empty clause; proof steps 258, core steps 15, original clauses in core 16, unit/conflict reasons 30
+n=8 caps=3-3-2 variables=560 clauses=3061 canonical_sha256=d7adcdda4bdb277790f0cfc4d5519c2f4dbba1d91490a94a6cc2f2db9fd55a6a verified empty clause; proof steps 608, core steps 23, original clauses in core 63, unit/conflict reasons 89
+n=10 caps=4-4-2 variables=1170 clauses=8225 canonical_sha256=c956a6202a90be1f05905888c2ab1e0b28034f5d19af09e45865de4b65308282 verified empty clause; proof steps 1748, core steps 62, original clauses in core 193, unit/conflict reasons 329
+n=10 caps=4-3-3 variables=1170 clauses=8210 canonical_sha256=45e01a705844ce553c33d804fc95e0459d8371c3be63843e94a30bb16544c51a verified empty clause; proof steps 1630, core steps 95, original clauses in core 327, unit/conflict reasons 601
+n=12 caps=5-5-2 variables=2112 clauses=18145 canonical_sha256=335a8efb86f59e6928dbefb80130b4840ff0ed3f3a1a28242a22ad20ce6b26a2 verified empty clause; proof steps 3890, core steps 85, original clauses in core 289, unit/conflict reasons 602
+n=12 caps=5-4-3 variables=2112 clauses=18110 canonical_sha256=7cabe836b57a958cbcf6b0cee950cec29f9fd24de302c98ee405b05a340a72b5 verified empty clause; proof steps 3576, core steps 207, original clauses in core 747, unit/conflict reasons 1794
+n=12 caps=4-4-4 variables=2112 clauses=18090 canonical_sha256=378054eafabe3207cbf52e58e425ce1a21b174d2daeb75c2e0228d42159d4f3d verified empty clause; proof steps 3522, core steps 579, original clauses in core 1961, unit/conflict reasons 13112
+n=14 caps=6-6-2 variables=3458 clauses=35103 canonical_sha256=d98a5707b9231889aef7c63202fd4238e3b0a98511ceea4472eed278f9ae441a verified empty clause; proof steps 7573, core steps 306, original clauses in core 1111, unit/conflict reasons 3509
+n=14 caps=6-5-3 variables=3458 clauses=35043 canonical_sha256=9642d63ada628643036edbb93af90664ad6c408e441e7707c4bb61798127d7c3 verified empty clause; proof steps 7089, core steps 605, original clauses in core 2451, unit/conflict reasons 11001
+n=14 caps=6-4-4 variables=3458 clauses=35023 canonical_sha256=12307492f9e474d02c640c9d3965a0a57cce85c94961edd55c5bf5bb451effd0 verified empty clause; proof steps 7399, core steps 1193, original clauses in core 4321, unit/conflict reasons 32842
+n=14 caps=5-5-4 variables=3458 clauses=34998 canonical_sha256=6c19ab865294b4a2e2bab9bea98caf62b39ca4e891502452eda106615537bae6 verified empty clause; proof steps 12900, core steps 5711, original clauses in core 8638, unit/conflict reasons 267251
+n=16 caps=7-7-2 variables=5280 clauses=61829 canonical_sha256=d1630fc77c429f1e98bea349ad43f7e26f5b7f4adb815a54bedd4afc56cad691 verified empty clause; proof steps 13736, core steps 759, original clauses in core 2906, unit/conflict reasons 19567
+n=16 caps=7-6-3 variables=5280 clauses=61739 canonical_sha256=401af41685d752c14ceb03201e100802860ca62343935c6d163d5cdcc2afa383 verified empty clause; proof steps 16778, core steps 4717, original clauses in core 10799, unit/conflict reasons 237848
+n=16 caps=7-5-4 variables=5280 clauses=61694 canonical_sha256=d64f90ebcad2bcbb636fdb90c7bbb28ae47963fd364bf7c98e51b7773a317269 verified empty clause; proof steps 19993, core steps 6888, original clauses in core 12848, unit/conflict reasons 361184
+n=16 caps=6-6-4 variables=5280 clauses=61664 canonical_sha256=bf0ba51d6c22c134c670fc25bc271ecee5edcbc4bfcb5ed5156560411b1a1236 verified empty clause; proof steps 76738, core steps 49170, original clauses in core 25097, unit/conflict reasons 3820685
+n=16 caps=6-5-5 variables=5280 clauses=61639 canonical_sha256=f67c5da1d44bb7ad7bf3fb3c43f7303efcd272fc61a1af217bfe094ad8013bbb verified empty clause; proof steps 132103, core steps 97474, original clauses in core 27132, unit/conflict reasons 7381492
+n=18 caps=8-8-2 variables=7650 clauses=101501 canonical_sha256=855749ba6127addea2123e4f6e600ffaa55189c93a79d7c906344c5385687d9f verified empty clause; proof steps 1694, core steps 1541, original clauses in core 7355, unit/conflict reasons 241840
+n=18 caps=8-7-3 variables=7650 clauses=101376 canonical_sha256=c9cf5254711ccbbe4c43e2f96b6b915835118deb2b2aecaaaaa8cccbbdf21633 verified empty clause; proof steps 25466, core steps 22048, original clauses in core 23065, unit/conflict reasons 2969743
+n=18 caps=8-6-4 variables=7650 clauses=101301 canonical_sha256=f67e4345b2b6525530ec994f489301e778d985158df08844a3bf71a32fabc130 verified empty clause; proof steps 57537, core steps 50645, original clauses in core 28817, unit/conflict reasons 6666005
+n=18 caps=8-5-5 variables=7650 clauses=101276 canonical_sha256=208d6156604d3e471404413c752e40a634f915f97de1bc2422268a838f804c32 verified empty clause; proof steps 61141, core steps 53410, original clauses in core 27449, unit/conflict reasons 6607709
+Verified 20 independently generated cases: mandatory=16, optional_n18=4.
+Certified n=18 cap partitions: 8-8-2, 8-7-3, 8-6-4, 8-5-5.

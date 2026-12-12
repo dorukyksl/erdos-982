@@ -1,0 +1,5 @@
+# İki yedi-adımlı uzaklık listesinin normalleştirilmesi
+
+**(a)** `Lⱼ=r₇(7−j)` ve `Rⱼ=r₇(7+j)` olsun; `j=1,…,7` ve sıralar 0–8 arasındadır. Her iki liste sıkı artar. `eⱼ=Lⱼ−(j−1)`, `fⱼ=Rⱼ−(j−1)` dizileri azalmayan tam sayılardır ve yalnızca 0,1,2 değerlerini alır. Sıfır olmayan `Lⱼ−Rⱼ` değerlerinin işaretleri en fazla bir kez değişir. Gerçekten bir `+,-,+` alt dizisi varsa ilk noktada `e≥1`, ikinci noktada `f≥2`, üçüncü noktada `e≥3` gerekir. Roller değişince `-,+,-` da olanaksızdır.
+
+İki yedi kenarlı kap yansımayla değiştirilebilir. Bu yüzden son eşitsiz çifti `Lⱼ>Rⱼ` olacak biçimde etiketlemek mümkündür. Başlangıçta `Lⱼ≤Rⱼ`, sonra `Lⱼ≥Rⱼ` olmak üzere tek bir kesim yeterlidir; başlangıç kısmı boş olabilir. Eğer kesin küçük olan bir `Lᵢ`’yi kesin büyük bir `Lⱼ` izliyorsa, `i`’de iki artış sayısı `(eᵢ,fᵢ)=(0,1)`, `j`’de `(eⱼ,fⱼ)=(2,1)` olmalıdır. Özellikle bu iki konum arasında `f=1` zorunludur. Her iki liste eşitse iki yön de geçerlidir. Bu normalleştirme en büyük desteğin yeri hakkında hüküm vermez.

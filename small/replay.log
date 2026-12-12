@@ -1,0 +1,26 @@
+checker control actual contradiction: accepted
+checker control missing dependency: rejected
+checker control forward dependency: rejected
+checker control satisfiable formula: rejected
+checker control tautology plus illegal empty: rejected
+checker control non-final contradiction: rejected
+producer/semantic-checker integration control passed
+6-6-2 verified UNSAT (7573 RUP steps)
+n=14 caps=6-6-2 variables=3458 clauses=35103 canonical_sha256=d98a5707b9231889aef7c63202fd4238e3b0a98511ceea4472eed278f9ae441a verified empty clause; proof steps 7573, core steps 306, original clauses in core 1111, unit/conflict reasons 3509
+6-5-3 verified UNSAT (7089 RUP steps)
+n=14 caps=6-5-3 variables=3458 clauses=35043 canonical_sha256=9642d63ada628643036edbb93af90664ad6c408e441e7707c4bb61798127d7c3 verified empty clause; proof steps 7089, core steps 605, original clauses in core 2451, unit/conflict reasons 11001
+6-4-4 verified UNSAT (7399 RUP steps)
+n=14 caps=6-4-4 variables=3458 clauses=35023 canonical_sha256=12307492f9e474d02c640c9d3965a0a57cce85c94961edd55c5bf5bb451effd0 verified empty clause; proof steps 7399, core steps 1193, original clauses in core 4321, unit/conflict reasons 32842
+5-5-4 verified UNSAT (12900 RUP steps)
+n=14 caps=5-5-4 variables=3458 clauses=34998 canonical_sha256=6c19ab865294b4a2e2bab9bea98caf62b39ca4e891502452eda106615537bae6 verified empty clause; proof steps 12900, core steps 5711, original clauses in core 8638, unit/conflict reasons 267251
+7-7-2 verified UNSAT (13736 RUP steps)
+n=16 caps=7-7-2 variables=5280 clauses=61829 canonical_sha256=d1630fc77c429f1e98bea349ad43f7e26f5b7f4adb815a54bedd4afc56cad691 verified empty clause; proof steps 13736, core steps 759, original clauses in core 2906, unit/conflict reasons 19567
+7-6-3 verified UNSAT (16778 RUP steps)
+n=16 caps=7-6-3 variables=5280 clauses=61739 canonical_sha256=401af41685d752c14ceb03201e100802860ca62343935c6d163d5cdcc2afa383 verified empty clause; proof steps 16778, core steps 4717, original clauses in core 10799, unit/conflict reasons 237848
+7-5-4 verified UNSAT (19993 RUP steps)
+n=16 caps=7-5-4 variables=5280 clauses=61694 canonical_sha256=d64f90ebcad2bcbb636fdb90c7bbb28ae47963fd364bf7c98e51b7773a317269 verified empty clause; proof steps 19993, core steps 6888, original clauses in core 12848, unit/conflict reasons 361184
+6-6-4 verified UNSAT (76738 RUP steps)
+n=16 caps=6-6-4 variables=5280 clauses=61664 canonical_sha256=bf0ba51d6c22c134c670fc25bc271ecee5edcbc4bfcb5ed5156560411b1a1236 verified empty clause; proof steps 76738, core steps 49170, original clauses in core 25097, unit/conflict reasons 3820685
+6-5-5 verified UNSAT (132103 RUP steps)
+n=16 caps=6-5-5 variables=5280 clauses=61639 canonical_sha256=f67c5da1d44bb7ad7bf3fb3c43f7303efcd272fc61a1af217bfe094ad8013bbb verified empty clause; proof steps 132103, core steps 97474, original clauses in core 27132, unit/conflict reasons 7381492
+Verified 9 cases by both routes. Odd orders follow by deletion.

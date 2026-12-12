@@ -1,0 +1,30 @@
+Asıl DIMACS
+c turning on binary mode checking
+c parsing input formula with 20093 variables and 358630 clauses
+c finished parsing, read 364329001 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 59472 of 358630 clauses in core                            
+c 1644381 of 3495353 lemmas in core using 217102489 resolution steps
+c 7250 RAT lemmas in core; 4 redundant literals in core lemmas
+s VERIFIED
+c verification time: 501.880 seconds
+c parsed a formula with 20093 variables and 358630 clauses
+c VERIFIED
+c allocated 1024 2420752 301395
+c Added clauses = 2003011.  Deleted clauses = 2002163.  Max live clauses = 358630
+c verification time = 23.83 secs
+Bağımsız DIMACS
+c turning on binary mode checking
+c parsing input formula with 20093 variables and 358630 clauses
+c finished parsing, read 364329001 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 59529 of 358630 clauses in core                            
+c 1643513 of 3495353 lemmas in core using 217105185 resolution steps
+c 7275 RAT lemmas in core; 4 redundant literals in core lemmas
+s VERIFIED
+c verification time: 501.736 seconds
+c parsed a formula with 20093 variables and 358630 clauses
+c VERIFIED
+c allocated 1024 2420752 301395
+c Added clauses = 2002143.  Deleted clauses = 2001302.  Max live clauses = 358630
+c verification time = 22.07 secs

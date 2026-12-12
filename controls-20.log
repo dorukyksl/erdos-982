@@ -1,0 +1,31 @@
+322 dosyanın SHA-256 özeti geçti.
+Bölümleme ['7-7-6', '8-6-6', '8-7-5', '8-8-4', '9-6-5', '9-7-4', '9-8-3', '9-9-2'] Toplam sertifika 170
+Çalıştırılıyor devir/proof controls.py
+Exact controls passed for 3 <= n <= 36, at every pin: regular n//2, perturbed n-1; strict convexity certified.
+Fishburn configuration: 3 distances at each pin, 4 hull vertices.
+Çalıştırılıyor n20_ortak geometri_kontrol.py
+(8, 6, 6) strict düzgün-1 üçgen 17 doğru ek madde 196833
+(8, 6, 6) strict düzgün-2 üçgen 17 doğru ek madde 196833
+(8, 6, 6) strict rasyonel üçgen 17 doğru ek madde 196838
+(8, 6, 6) tie_short düzgün-1 üçgen 17 doğru ek madde 196833
+(8, 6, 6) tie_short düzgün-2 üçgen 17 doğru ek madde 196833
+(8, 6, 6) tie_short rasyonel üçgen 17 doğru ek madde 196838
+(7, 7, 6) strict düzgün-1 üçgen 17 doğru ek madde 193977
+(7, 7, 6) strict düzgün-2 üçgen 17 doğru ek madde 193977
+(7, 7, 6) strict rasyonel üçgen 17 doğru ek madde 193982
+(7, 7, 6) tie_short düzgün-1 üçgen 17 doğru ek madde 193977
+(7, 7, 6) tie_short düzgün-2 üçgen 17 doğru ek madde 193977
+(7, 7, 6) tie_short rasyonel üçgen 17 doğru ek madde 193982
+(7, 7, 6) tie_long düzgün-1 üçgen 17 doğru ek madde 193977
+(7, 7, 6) tie_long düzgün-2 üçgen 17 doğru ek madde 193977
+(7, 7, 6) tie_long rasyonel üçgen 17 doğru ek madde 193982
+Çalıştırılıyor n20_genel projeksiyon_kontrol.py
+eşkenar=True, içe_çekim=False, 3244 geometri maddesi kesin olarak sağlandı.
+eşkenar=True, içe_çekim=True, 3244 geometri maddesi kesin olarak sağlandı.
+eşkenar=False, içe_çekim=False, 2551 geometri maddesi kesin olarak sağlandı.
+eşkenar=False, içe_çekim=True, 2551 geometri maddesi kesin olarak sağlandı.
+Çalıştırılıyor n20_776 destek_kontrol.py
+Düzgün kirişler 0 17 13484 geometri maddesi doğru
+Düzgün kirişler 2 17 13484 geometri maddesi doğru
+Rasyonel koordinatlar 0 17 13484 geometri maddesi doğru
+Bütünlük, kapsam ve kesin kontroller geçti.

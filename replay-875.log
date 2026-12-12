@@ -1,0 +1,33 @@
+474 dosyanın SHA-256 özeti geçti.
+Bölümleme ['7-7-6', '8-6-6', '8-7-5', '8-8-4', '9-6-5', '9-7-4', '9-8-3', '9-9-2'] Toplam sertifika 170
+Çalıştırılıyor n20_875 dogrula.py
+duzgun0 17 199157 ek madde doğru
+duzgun2 17 199157 ek madde doğru
+rasyonel 17 199157 ek madde doğru
+side2 10640 275750
+c 36322 of 304640 lemmas in core using 3202777 resolution steps
+c 0 RAT lemmas in core; 3 redundant literals in core lemmas
+s VERIFIED
+c VERIFIED
+F12 10859 175474
+c 20690 of 88326 lemmas in core using 1722993 resolution steps
+c 4012 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c VERIFIED
+T10 20093 329660
+c 918549 of 933727 lemmas in core using 128268076 resolution steps
+c 6727 RAT lemmas in core; 103 redundant literals in core lemmas
+s VERIFIED
+c VERIFIED
+T02 20093 329661
+c 391236 of 400260 lemmas in core using 43069562 resolution steps
+c 6283 RAT lemmas in core; 2062 redundant literals in core lemmas
+s VERIFIED
+c VERIFIED
+R01 20093 358630
+c 1624445 of 1643514 lemmas in core using 214003219 resolution steps
+c 6747 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c VERIFIED
+süre 725.679
+Seçilen sertifikalar son boş maddeye kadar doğrulandı.

@@ -1,0 +1,11 @@
+Aynı değişken ve madde sayıları 7650 101389
+İki kesin kontroldeki aktarım sayısı 178
+RUP eklemesi 953529
+c 37701 of 101389 clauses in core                            
+c 942931 of 953530 lemmas in core using 108146188 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c verification time: 107.825 seconds
+c VERIFIED
+c verification time = 8.70 secs
+İki denetim tamamlandı. 118.79 saniye.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version when referring to the proof or its computational certificates."
+type: software
+title: "Distinct distances from a vertex of a convex polygon, 14–21 vertices"
+authors:
+  - family-names: "Yüksel"
+    given-names: "Doruk"
+version: "1.0"
+date-released: 2026-12-12
+repository-code: "https://github.com/dorukyksl/erdos-982"
+url: "https://github.com/dorukyksl/erdos-982/releases/tag/v1.0"
